@@ -1,0 +1,15 @@
+C:\Users\Phriethan Mahalingam\source\repos\MsgBx\MsgBx\bin\Debug\MsgBx.exe.config
+C:\Users\Phriethan Mahalingam\source\repos\MsgBx\MsgBx\bin\Debug\MsgBx.exe
+C:\Users\Phriethan Mahalingam\source\repos\MsgBx\MsgBx\bin\Debug\MsgBx.pdb
+C:\Users\Phriethan Mahalingam\source\repos\MsgBx\MsgBx\obj\Debug\MsgBx.csproj.AssemblyReference.cache
+C:\Users\Phriethan Mahalingam\source\repos\MsgBx\MsgBx\obj\Debug\MainWindow.g.cs
+C:\Users\Phriethan Mahalingam\source\repos\MsgBx\MsgBx\obj\Debug\App.g.cs
+C:\Users\Phriethan Mahalingam\source\repos\MsgBx\MsgBx\obj\Debug\MsgBx_MarkupCompile.cache
+C:\Users\Phriethan Mahalingam\source\repos\MsgBx\MsgBx\obj\Debug\MsgBx_MarkupCompile.lref
+C:\Users\Phriethan Mahalingam\source\repos\MsgBx\MsgBx\obj\Debug\MainWindow.baml
+C:\Users\Phriethan Mahalingam\source\repos\MsgBx\MsgBx\obj\Debug\MsgBx.g.resources
+C:\Users\Phriethan Mahalingam\source\repos\MsgBx\MsgBx\obj\Debug\MsgBx.Properties.Resources.resources
+C:\Users\Phriethan Mahalingam\source\repos\MsgBx\MsgBx\obj\Debug\MsgBx.csproj.GenerateResource.cache
+C:\Users\Phriethan Mahalingam\source\repos\MsgBx\MsgBx\obj\Debug\MsgBx.csproj.CoreCompileInputs.cache
+C:\Users\Phriethan Mahalingam\source\repos\MsgBx\MsgBx\obj\Debug\MsgBx.exe
+C:\Users\Phriethan Mahalingam\source\repos\MsgBx\MsgBx\obj\Debug\MsgBx.pdb
